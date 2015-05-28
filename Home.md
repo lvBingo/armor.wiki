@@ -2,10 +2,7 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents">
 <ul>
-<li><a href="#sec-1">1. 说明</a></li>
-<li><a href="#sec-2">2. 系统介绍</a></li>
-<li><a href="#sec-3">3. 开发</a></li>
-<li><a href="#sec-4">4. 其他</a></li>
+<li><a href="#sec-1">说明</a></li>
 </ul>
 </div>
 </div>
@@ -18,7 +15,8 @@
 
 # 系统介绍<a id="sec-2" name="sec-2"></a>
 
--   [armor目录结构](./Inf)
--   [armor的通讯思想](./Install)
--   [Css及Javascript说明](./SA-and-QA)
+-   [armor目录结构](./folder)
+-   [armor的通讯思路](./communications)
+-   [armor库的MSS简述](./SA-and-QA)
 
+若有新加入的Tips会继续补充。
