@@ -2,7 +2,8 @@
 <h2>Table of Contents</h2>
 <div id="text-table-of-contents">
 <ul>
-<li><a href="#sec-1">说明</a></li>
+<li><a href="#sec-1">1. 说明</a></li>
+<li><a href="#sec-2">2. 系统介绍</a></li>
 </ul>
 </div>
 </div>
