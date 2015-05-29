@@ -55,7 +55,7 @@ inline js 中涉及交互的js基于 window.page 变量空间；涉及avalon的�
 
 
 <br/><br/>
-# .css说明<a id="sec-2" name="sec-2"></a>
+# .css说明<a id="sec-3" name="sec-3"></a>
 所有html文件的初始化css为：/static/css/wapsite/base-css.css。该css中定义了全局节点的初始状态、全局性质的css组件、PC端中的基础样式——即.details居中 宽度360。
 
 <br/><br/>
